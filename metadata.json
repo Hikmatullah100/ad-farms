@@ -1,0 +1,6 @@
+{
+  "name": "AD FARMS",
+  "description": "AD FARMS is a performance marketing and digital advertising agency helping businesses reach the right audience, craft high-converting creatives, and scale smarter campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
